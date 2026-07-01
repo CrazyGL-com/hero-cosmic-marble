@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-cosmic-marble",
-	"version": "0.1.0",
-	"description": "Cosmic Marble — a procedurally-textured planet with swirling clouds, rim atmosphere, and a star field.",
+	"version": "0.1.1",
+	"description": "Cosmic Marble — A procedurally-textured planet fills the background — swirling FBM clouds, atmosphere scattering at the rim, slow rotation, scattered stars. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,30 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"planet",
+		"marble",
+		"procedural",
+		"noise",
+		"atmosphere",
+		"premium",
+		"cosmic-marble",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-cosmic-marble/issues"
 	}
 }
